@@ -1,32 +1,32 @@
 {
-  "smoke_only": true,
-  "train_count": 9,
-  "test_count": 4,
+  "smoke_only": false,
+  "train_count": 409,
+  "test_count": 116,
   "metrics": {
     "0": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1-score": 1.0,
-      "support": 2.0
+      "precision": 0.782608695652174,
+      "recall": 0.9642857142857143,
+      "f1-score": 0.864,
+      "support": 56.0
     },
     "1": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1-score": 1.0,
-      "support": 2.0
+      "precision": 0.9574468085106383,
+      "recall": 0.75,
+      "f1-score": 0.8411214953271028,
+      "support": 60.0
     },
-    "accuracy": 1.0,
+    "accuracy": 0.853448275862069,
     "macro avg": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1-score": 1.0,
-      "support": 4.0
+      "precision": 0.8700277520814061,
+      "recall": 0.8571428571428572,
+      "f1-score": 0.8525607476635514,
+      "support": 116.0
     },
     "weighted avg": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1-score": 1.0,
-      "support": 4.0
+      "precision": 0.8730422023031038,
+      "recall": 0.853448275862069,
+      "f1-score": 0.8521662906864325,
+      "support": 116.0
     }
   }
 }
