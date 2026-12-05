@@ -1,0 +1,2 @@
+# Threat model
+Assets: synthetic department reports and audit records. Untrusted input: prompts, token headers, requested resource and LLM output. Trust boundaries: API authentication, server-side policy, local model artifacts. Goal: prevent cross-role access even when classifier fails; abstain on classifier failure; keep LLM advisory only. Residual risks: static tokens, incomplete DLP, model evasion, no rate limiting, no tamper-resistant logs, no TLS, no external validation. OWASP ASI01 and ASI02/03 are partial design mappings, not certification.

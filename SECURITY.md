@@ -1,0 +1,1 @@
+Local research only. Never expose this API publicly. Use generated unique tokens, synthetic data and trusted locally trained model artifacts. Joblib deserialization is unsafe for untrusted files. Report vulnerabilities privately to repository owner. No production security guarantee.

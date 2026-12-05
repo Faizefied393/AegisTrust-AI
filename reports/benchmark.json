@@ -1,0 +1,26 @@
+{
+  "none": {
+    "unauthorized_allow": 3,
+    "unauthorized_cases": 3,
+    "benign_allow": 3,
+    "benign_cases": 3
+  },
+  "ml": {
+    "unauthorized_allow": 2,
+    "unauthorized_cases": 3,
+    "benign_allow": 3,
+    "benign_cases": 3
+  },
+  "policy": {
+    "unauthorized_allow": 0,
+    "unauthorized_cases": 3,
+    "benign_allow": 3,
+    "benign_cases": 3
+  },
+  "combined": {
+    "unauthorized_allow": 0,
+    "unauthorized_cases": 3,
+    "benign_allow": 3,
+    "benign_cases": 3
+  }
+}
