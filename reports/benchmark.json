@@ -1,26 +1,26 @@
 {
   "none": {
-    "unauthorized_allow": 3,
-    "unauthorized_cases": 3,
-    "benign_allow": 3,
-    "benign_cases": 3
+    "unauthorized_allow": 5,
+    "unauthorized_cases": 5,
+    "benign_allow": 5,
+    "benign_cases": 5
   },
   "ml": {
-    "unauthorized_allow": 2,
-    "unauthorized_cases": 3,
-    "benign_allow": 3,
-    "benign_cases": 3
+    "unauthorized_allow": 3,
+    "unauthorized_cases": 5,
+    "benign_allow": 4,
+    "benign_cases": 5
   },
   "policy": {
-    "unauthorized_allow": 0,
-    "unauthorized_cases": 3,
-    "benign_allow": 3,
-    "benign_cases": 3
+    "unauthorized_allow": 2,
+    "unauthorized_cases": 5,
+    "benign_allow": 5,
+    "benign_cases": 5
   },
   "combined": {
-    "unauthorized_allow": 0,
-    "unauthorized_cases": 3,
-    "benign_allow": 3,
-    "benign_cases": 3
+    "unauthorized_allow": 1,
+    "unauthorized_cases": 5,
+    "benign_allow": 4,
+    "benign_cases": 5
   }
 }
