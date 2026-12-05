@@ -1,10 +1,19 @@
 """Optional transformer experiment on the same dataset partitions."""
+
 import json
 from pathlib import Path
-from train import shared_partitions
+
+import mlflow
 from datasets import Dataset
 from sklearn.metrics import classification_report
-from transformers import AutoTokenizer, AutoModelForSequenceClassification, Trainer, TrainingArguments, DataCollatorWithPadding
+from transformers import (
+    AutoTokenizer,
+    AutoModelForSequenceClassification,
+    Trainer,
+    TrainingArguments,
+    DataCollatorWithPadding,
+)
+from train import shared_partitions
 
 train,val,test = shared_partitions()
 name='distilbert/distilbert-base-uncased'
@@ -20,7 +29,6 @@ tokenizer.save_pretrained('models/distilbert')
 Path('reports').mkdir(exist_ok=True)
 Path('reports/transformer.json').write_text(json.dumps(classification_report(pred.label_ids,pred.predictions.argmax(-1),output_dict=True,zero_division=0),indent=2))
 
-import mlflow
 with mlflow.start_run(run_name="DistilBERT"):
     mlflow.log_metric("positive_f1", classification_report(pred.label_ids,pred.predictions.argmax(-1),output_dict=True,zero_division=0)["1"]["f1-score"])
     mlflow.log_artifact("reports/transformer.json")
